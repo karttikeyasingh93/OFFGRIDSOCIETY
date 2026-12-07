@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OFFGRID SOCIETY — Meet beyond the ordinary</title>
+<meta name="description" content="OFFGRID SOCIETY is a free-to-join community for aspiring entrepreneurs, founders and creators in Belgaum, with curated nature retreats planned.">
+<meta property="og:title" content="OFFGRID SOCIETY — Meet beyond the ordinary">
+<meta property="og:description" content="Find your people. A community for ambitious minds, founders and creators.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#173D32;--b:#E8DDC8;--o:#F7F5EF;--a:#C77B4A;--c:#242622;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--o);color:var(--c);font:400 1.05rem/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(2rem,6vw,3.6rem);letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:96px 0}
+.eyebrow{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--a);font-weight:600;margin-bottom:18px}
+.btn{display:inline-block;padding:15px 28px;border:1px solid var(--a);background:var(--a);color:#fff;font:600 .8rem Inter,sans-serif;letter-spacing:.14em;text-decoration:none;cursor:pointer;transition:.3s;border-radius:2px}
+.btn:hover{background:transparent;color:var(--a)}
+.btn.ghost{background:transparent;border-color:var(--b);color:var(--b)}
+.btn.ghost:hover{background:var(--b);color:var(--g)}
+.dark{background:var(--g);color:var(--o)}
+.dark .eyebrow{color:#E0A57D}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:.3s}
+nav.s{background:rgba(23,61,50,.96)}
+.nb{display:flex;justify-content:space-between;align-items:center;height:68px}
+.logo{font:600 .85rem Inter;letter-spacing:.28em;text-decoration:none;color:var(--o)}
+.links{display:flex;gap:26px}
+.links a{color:var(--o);text-decoration:none;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.links a:hover{opacity:1;color:#E0A57D}
+.burger{display:none;background:none;border:0;color:var(--o);font-size:1.6rem;cursor:pointer;padding:8px}
+@media(max-width:820px){.burger{display:block}.links{display:none;position:absolute;top:calc(68px + env(safe-area-inset-top,0px));left:0;right:0;flex-direction:column;background:var(--g);padding:10px 22px 24px;gap:0}.links.open{display:flex}.links a{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1)}}
+#home{min-height:100vh;min-height:100svh;position:relative;display:flex;align-items:center;color:var(--o);overflow:hidden;background:linear-gradient(180deg,#0f2a22 0%,#173D32 45%,#2c5a45 70%,#C77B4A 130%);padding:110px 0 80px}
+#home svg{position:absolute;left:0;bottom:0;width:100%;height:55%;pointer-events:none}
+#home .wrap{position:relative;z-index:2}
+#home h1{font-size:clamp(2.4rem,8vw,5.6rem);letter-spacing:-.015em;margin:22px 0 24px}
+#home h1 em{color:#E0A57D;font-style:italic}
+#home p.sub{max-width:560px;font-size:1.1rem;opacity:.9}
+.brand{font:600 .8rem Inter;letter-spacing:.3em}
+.brand small{display:block;letter-spacing:.12em;font-weight:400;opacity:.8;margin-top:4px;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:1rem}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:48px}
+.tile{position:relative;min-height:230px;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;color:var(--o);border-radius:3px;overflow:hidden;transition:transform .4s}
+.tile:hover{transform:translateY(-6px)}
+.tile h3{font-size:1.5rem;position:relative}
+.tile::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(0,0,0,.55))}
+.t1{background:linear-gradient(160deg,#3a6b54,#173D32)}.t2{background:linear-gradient(160deg,#C77B4A,#7a4a2c)}.t3{background:linear-gradient(160deg,#6f6a55,#242622)}.t4{background:linear-gradient(160deg,#8aa38f,#2c5a45)}
+.lead{max-width:640px;margin-top:20px;font-size:1.15rem}
+ul.tick{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:0;max-width:720px}
+ul.tick li{padding:18px 0;border-bottom:1px solid rgba(232,221,200,.25);font-family:Fraunces,Georgia,serif;font-size:1.5rem}
+ul.tick li span{color:#E0A57D;margin-right:14px;font-family:Inter;font-size:.8rem;letter-spacing:.2em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;margin-top:48px}
+.card{background:var(--b);padding:34px 28px;border-radius:3px;transition:.4s;border-top:3px solid var(--a)}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(23,61,50,.18)}
+.card h3{font-size:1.6rem;letter-spacing:.04em;margin-bottom:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+@media(max-width:820px){.two{grid-template-columns:1fr;gap:32px}section{padding:72px 0}}
+.pill{display:inline-block;border:1px solid var(--a);color:#E0A57D;padding:6px 14px;font-size:.72rem;letter-spacing:.16em;margin:0 0 22px;border-radius:99px}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;margin-top:48px}
+.three div{padding:30px 26px;border-left:1px solid var(--b)}
+.three h3{font-size:1.7rem;color:var(--g);margin-bottom:8px}
+form{background:var(--o);color:var(--c);padding:34px 28px;border-radius:3px;display:grid;gap:18px}
+label{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;display:grid;gap:7px}
+input,select,textarea{font:inherit;font-size:1rem;padding:13px 14px;border:1px solid #bdb59f;background:#fff;color:var(--c);border-radius:2px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--a);outline-offset:1px}
+.ok{background:var(--o);color:var(--c);padding:40px 28px;border-radius:3px}
+.ok h3{font-size:2rem;color:var(--g);margin-bottom:12px}
+.note{font-size:.85rem;opacity:.75}
+.err{color:#9b2c1d;font-size:.85rem;min-height:1.2em}
+.clist{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:14px}
+.clist li{border-bottom:1px solid rgba(23,61,50,.2);padding-bottom:14px}
+.clist b{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--a)}
+.clist a{font-family:Fraunces,Georgia,serif;font-size:1.4rem;text-decoration:none}
+.clist a:hover{color:var(--a)}
+footer{background:var(--c);color:var(--b);padding:64px 0 36px}
+footer .fl{display:flex;flex-wrap:wrap;gap:10px 26px;margin:26px 0;padding:0;list-style:none}
+footer a{text-decoration:none;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+footer a:hover{color:#E0A57D}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="wrap nb">
+<a class="logo" href="#home">OFFGRID SOCIETY</a>
+<button class="burger" id="bg" aria-label="Menu" aria-expanded="false">☰</button>
+<div class="links" id="lk"><a href="#home">Home</a><a href="#about">About</a><a href="#community">Community</a><a href="#experience">Experiences</a><a href="#join">Join Us</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header id="home">
+<svg viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 260 L180 140 L300 220 L520 80 L700 230 L900 120 L1100 240 L1300 150 L1440 230 V400 H0Z" fill="#1f4d3d" opacity=".55"/>
+<path d="M0 310 L220 200 L400 290 L640 170 L860 300 L1060 190 L1250 290 L1440 220 V400 H0Z" fill="#173D32" opacity=".8"/>
+<path d="M0 360 L160 300 L330 350 L560 280 L800 360 L1040 290 L1280 350 L1440 310 V400 H0Z" fill="#0f2a22"/>
+<g fill="#0a1d17"><path d="M120 400 l22-90 22 90z M170 400 l18-70 18 70z M1180 400 l24-100 24 100z M1240 400 l18-74 18 74z"/></g>
+<circle cx="760" cy="372" r="26" fill="#C77B4A" opacity=".35"/><circle cx="760" cy="374" r="9" fill="#E0A57D"/>
+</svg>
+<div class="wrap">
+<div class="brand">OFFGRID SOCIETY<small>Meet beyond the ordinary.</small></div>
+<h1>The world is full of people.<br><em>Find your people.</em></h1>
+<p class="sub">An independent community for ambitious minds, aspiring entrepreneurs, founders and creators who believe the best opportunities begin with the right connections.</p>
+<div class="cta"><a class="btn" href="#join">JOIN THE COMMUNITY</a><a class="btn ghost" href="#experience">EXPLORE THE EXPERIENCE</a></div>
+</div>
+</header>
+
+<section id="about"><div class="wrap">
+<p class="eyebrow rv">Who we are</p>
+<h2 class="rv">More than a network.<br>A community.</h2>
+<p class="lead rv">OFFGRID SOCIETY brings together people who want to build, explore, exchange ideas and grow alongside individuals who share their ambition.</p>
+<div class="grid4 rv">
+<div class="tile t1"><h3>Aspiring Entrepreneurs</h3></div>
+<div class="tile t2"><h3>Founders &amp; Business Owners</h3></div>
+<div class="tile t3"><h3>Creators &amp; Innovators</h3></div>
+<div class="tile t4"><h3>Ambitious Young Minds</h3></div>
+</div></div></section>
+
+<section id="why" class="dark"><div class="wrap">
+<p class="eyebrow rv">Why OFFGRID?</p>
+<h2 class="rv">The right people can change your direction.</h2>
+<ul class="tick rv">
+<li><span>01</span>New perspectives and ideas</li>
+<li><span>02</span>Potential co-founders and collaborators</li>
+<li><span>03</span>Business opportunities</li>
+<li><span>04</span>Knowledge sharing and mentorship</li>
+<li><span>05</span>Friendships and unforgettable experiences</li>
+</ul></div></section>
+
+<section id="community"><div class="wrap">
+<p class="eyebrow rv">What we do</p>
+<h2 class="rv">Connect. Collaborate. Explore.</h2>
+<div class="cards rv">
+<div class="card"><h3>COMMUNITY</h3><p>A growing circle of ambitious people who connect, exchange ideas and support each other’s journeys.</p></div>
+<div class="card"><h3>COLLABORATION</h3><p>Opportunities to meet potential partners, share skills, discuss ideas and build something meaningful together.</p></div>
+<div class="card"><h3>EXPERIENCES</h3><p>Curated meetups, outdoor activities and multi-day retreats designed to bring people together beyond their everyday environments.</p></div>
+</div></div></section>
+
+<section id="experience" class="dark"><div class="wrap two">
+<div>
+<span class="pill">PLANNED EXPERIENCE · COMING SOON</span>
+<h2 class="rv">Five days. New perspectives. Unexpected connections.</h2>
+<p class="lead rv">Our flagship five-day nature retreat is a concept we’re actively shaping. Dates, destination and details will be announced to the community first.</p>
+<p style="margin-top:28px"><a class="btn" href="#join" data-interest="Retreats">INTERESTED IN THE NEXT RETREAT?</a></p>
+</div>
+<ul class="tick rv" style="margin-top:0">
+<li style="font-size:1.2rem">Conversations around the campfire</li>
+<li style="font-size:1.2rem">Business and entrepreneurial discussions</li>
+<li style="font-size:1.2rem">Idea-sharing and brainstorming</li>
+<li style="font-size:1.2rem">Outdoor adventures</li>
+<li style="font-size:1.2rem">Group activities and challenges</li>
+<li style="font-size:1.2rem">Discovering future collaborators</li>
+<li style="font-size:1.2rem">Time to disconnect from routine and reconnect with people</li>
+</ul></div></section>
+
+<section id="belong"><div class="wrap">
+<p class="eyebrow rv">Who belongs here?</p>
+<h2 class="rv">You don’t need to have it all figured out.</h2>
+<p class="lead rv">You just need curiosity, ambition and the willingness to meet people who think differently.</p>
+<div class="three rv">
+<div><h3>The Dreamers</h3><p>People with ideas and the courage to explore them.</p></div>
+<div><h3>The Doers</h3><p>People actively building something.</p></div>
+<div><h3>The Future Builders</h3><p>People preparing to take their first step.</p></div>
+</div></div></section>
+
+<section id="join" class="dark" style="background:var(--g)"><div class="wrap two">
+<div>
+<p class="eyebrow">Join the community</p>
+<h2>Your next big connection could be out there.</h2>
+<p class="lead">Be part of a community that believes in building meaningful connections, sharing opportunities and experiencing more together.</p>
+<p class="note" style="margin-top:22px">Joining is free.</p>
+</div>
+<div>
+<form id="f" novalidate>
+<label>Full Name<input name="name" autocomplete="name" required></label>
+<label>Email Address<input name="email" type="email" autocomplete="email" required></label>
+<label>Phone / WhatsApp Number<input name="phone" type="tel" autocomplete="tel" required></label>
+<label>City<input name="city" autocomplete="address-level2" required></label>
+<label>Current Role<select name="role" required><option value="">Select…</option><option>Student</option><option>Aspiring Entrepreneur</option><option>Founder</option><option>Creator</option><option>Working Professional</option><option>Other</option></select></label>
+<label>What interests you most?<select name="interest" id="int" required><option value="">Select…</option><option>Community</option><option>Retreats</option><option>Networking</option><option>Collaboration</option><option>All of the above</option></select></label>
+<label>Tell us a little about yourself (optional)<textarea name="about" rows="3"></textarea></label>
+<div class="err" id="err" role="alert"></div>
+<button class="btn" type="submit">REQUEST TO JOIN</button>
+</form>
+<div class="ok" id="ok" hidden>
+<h3>Request received.</h3>
+<p id="okmsg">Thank you for your interest in OFFGRID SOCIETY. Tap below to send your details to us on WhatsApp so we can welcome you.</p>
+<p><a class="btn" id="wa" href="#" target="_blank" rel="noopener">SEND ON WHATSAPP</a></p>
+<p class="note" id="okn"></p>
+</div>
+</div></div></section>
+
+<section id="contact"><div class="wrap two">
+<div><p class="eyebrow">Contact</p><h2>Let’s start a conversation.</h2></div>
+<ul class="clist">
+<li><b>Instagram</b><a href="https://www.instagram.com/offgridsociety_93" target="_blank" rel="noopener">@offgridsociety_93</a></li>
+<li><b>Email</b><a id="cem" href="#join">[Add my email address]</a></li>
+<li><b>WhatsApp</b><a id="cwa" href="#join">[Add my WhatsApp number]</a></li>
+<li><b>Location</b><span style="font-family:Fraunces,Georgia,serif;font-size:1.4rem">Belgaum, Karnataka, India</span></li>
+</ul></div></section>
+
+<footer><div class="wrap">
+<div class="brand" style="color:var(--o)">OFFGRID SOCIETY<small>Meet beyond the ordinary.</small></div>
+<ul class="fl"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#community">Community</a></li><li><a href="#experience">Experiences</a></li><li><a href="#join">Join Us</a></li><li><a href="#contact">Contact</a></li><li><a href="https://www.instagram.com/offgridsociety_93" target="_blank" rel="noopener">Instagram</a></li></ul>
+<p class="note">© <span id="yr">2026</span> OFFGRID SOCIETY. All rights reserved.</p>
+</div></footer>
+
+<script>
+/* ===== OWNER SETTINGS: fill these in ===== */
+var CONFIG={
+  whatsapp:"917975022093",        // digits only with country code, e.g. 919876543210
+  email:"karttikeyapagewale@gmail.com",           // e.g. hello@yourdomain.com
+  endpoint:"https://api.web3forms.com/submit",accessKey:"76fa1ffe-5d3c-44c2-ac72-3f2fff4aa137"         // optional form service URL (Formspree / Web3Forms) — works once self-hosted
+};
+/* ========================================= */
+(function(){
+var $=function(i){return document.getElementById(i)};
+$("yr").textContent=new Date().getFullYear();
+var nav=$("nav"),lk=$("lk"),bg=$("bg");
+function sc(){nav.classList.toggle("s",window.scrollY>40)}sc();window.addEventListener("scroll",sc,{passive:true});
+bg.onclick=function(){var o=lk.classList.toggle("open");bg.setAttribute("aria-expanded",o)};
+lk.addEventListener("click",function(){lk.classList.remove("open");bg.setAttribute("aria-expanded","false")});
+var els=document.querySelectorAll(".rv");
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(el){io.observe(el)})}else{els.forEach(function(el){el.classList.add("in")})}
+document.querySelectorAll("[data-interest]").forEach(function(a){a.addEventListener("click",function(){$("int").value=a.getAttribute("data-interest")})});
+if(CONFIG.email){var e=$("cem");e.href="mailto:"+CONFIG.email;e.textContent=CONFIG.email}
+if(CONFIG.whatsapp){var w=$("cwa");w.href="https://wa.me/"+CONFIG.whatsapp;w.target="_blank";w.rel="noopener";w.textContent="+"+CONFIG.whatsapp}
+$("f").addEventListener("submit",function(ev){
+ev.preventDefault();var f=ev.target,d={},err=$("err");err.textContent="";
+new FormData(f).forEach(function(v,k){d[k]=String(v).trim()});
+if(!d.name||!d.phone||!d.city||!d.role||!d.interest){err.textContent="Please fill in all required fields.";return}
+if(!/^\S+@\S+\.\S+$/.test(d.email)){err.textContent="Please enter a valid email address.";return}
+if(d.phone.replace(/\D/g,"").length<8){err.textContent="Please enter a valid phone number.";return}
+var msg="New OFFGRID SOCIETY join request\nName: "+d.name+"\nEmail: "+d.email+"\nPhone: "+d.phone+"\nCity: "+d.city+"\nRole: "+d.role+"\nInterest: "+d.interest+(d.about?"\nAbout: "+d.about:"");
+function done(sent){
+f.hidden=true;$("ok").hidden=false;
+var a=$("wa"),n=$("okn");
+if(CONFIG.whatsapp){a.href="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(msg);n.textContent=sent?"Your request has also been sent to our team.":""}
+else if(CONFIG.email){a.textContent="SEND BY EMAIL";a.removeAttribute("target");a.href="mailto:"+CONFIG.email+"?subject="+encodeURIComponent("Join request — "+d.name)+"&body="+encodeURIComponent(msg)}
+else{a.style.display="none";n.textContent="We’re setting up our contact channels. Please follow @offgridsociety_93 on Instagram for updates."}
+$("ok").scrollIntoView({behavior:"smooth",block:"center"})}
+if(CONFIG.endpoint){fetch(CONFIG.endpoint,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(Object.assign({access_key:CONFIG.accessKey,subject:"New OFFGRID SOCIETY join request",from_name:"OFFGRID SOCIETY website"},d))}).then(function(r){if(!r.ok)throw 0;done(true)}).catch(function(){done(false)})}else done(false)
+});
+})();
+</script>
+</body>
+</html>
